@@ -82,3 +82,7 @@ Accept the authorization prompt on the phone
  Phase 0 – Environment setup and project structure
 
 --- 
+
+##Current Phase
+
+Android Setup to be done
